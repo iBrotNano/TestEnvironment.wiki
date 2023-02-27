@@ -1,4 +1,4 @@
-# Set the version by an action [#1](/iBrotNano/TestEnvironment/issues/1)
+# Details
 
 ## TODOs
 
